@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Not Found — CentreKey</title>
+  <meta name="description" content="The page you're looking for can't be found. Find your way back to CentreKey Property Management.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0A0A0A">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="icon" type="image/jpeg" href="/images/centrekey-logo.jpeg">
+  <script src="/js/analytics.js" defer></script>
+
+  <style>
+    .err-page {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 4rem var(--gutter);
+      background: var(--ink);
+      color: var(--white);
+      position: relative;
+    }
+    .err-num {
+      font-family: var(--font-display);
+      font-size: clamp(8rem, 25vw, 20rem);
+      font-weight: 300;
+      line-height: 0.85;
+      letter-spacing: -0.05em;
+      color: var(--accent);
+      margin: 0;
+    }
+    .err-title {
+      color: var(--white);
+      font-size: clamp(1.75rem, 3vw, 2.5rem);
+      font-weight: 400;
+      margin: 1.5rem 0 1rem;
+    }
+    .err-lead {
+      color: rgba(255,255,255,0.75);
+      font-size: 1.125rem;
+      max-width: 52ch;
+      margin: 0 auto 2.5rem;
+      line-height: 1.55;
+    }
+    .err-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      justify-content: center;
+    }
+    .err-logo {
+      position: absolute;
+      top: 2rem;
+      left: 2rem;
+      height: 96px;
+      width: auto;
+      box-shadow: 0 8px 30px rgba(10, 10, 10, 0.18);
+      border-radius: 6px;
+    }
+    @media (max-width: 720px) {
+      .err-logo { height: 64px; top: 1.5rem; left: 1.5rem; }
+    }
+  </style>
+  <meta property="og:image" content="https://centrekey.com/images/og-share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://centrekey.com/images/og-share.png">
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@type":["Organization","RealEstateAgent","ProfessionalService"],"@id":"https://centrekey.com/#org","name":"CentreKey Property Management","alternateName":"CentreKey","url":"https://centrekey.com/","logo":"https://centrekey.com/images/centrekey-logo.jpeg","image":"https://centrekey.com/images/og-share.png","description":"Modern, technology-led condo property management for the GTA.","telephone":"+1-416-555-0000","email":"hello@centrekey.com","address":{"@type":"PostalAddress","addressLocality":"Toronto","addressRegion":"ON","addressCountry":"CA"}}
+</script>
+</head>
+<body>
+  <a href="/" class="brand"><img src="/images/centrekey-logo.jpeg" alt="CentreKey home" class="err-logo"></a>
+
+  <main id="main" class="err-page">
+    <p class="err-num">404</p>
+    <h1 class="err-title">Looks like that page has moved out.</h1>
+    <p class="err-lead">The address you're looking for isn't here. It may have been renamed, removed, or it never existed in the first place. Try one of these instead:</p>
+    <div class="err-actions">
+      <a href="/" class="btn btn--accent btn--lg">Back to Homepage <span class="btn-arrow" aria-hidden="true">→</span></a>
+      <a href="/owners.html" class="btn btn--outline btn--lg" style="border-color: rgba(255,255,255,0.4); color: #fff;">For Owners</a>
+      <a href="/contact.html" class="btn btn--outline btn--lg" style="border-color: rgba(255,255,255,0.4); color: #fff;">Contact Us</a>
+    </div>
+  </main>
+</body>
+</html>

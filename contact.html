@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — CentreKey Property Management</title>
+  <meta name="description" content="Get in touch with CentreKey. General inquiries, owner support, realtor partnerships, and frequently asked questions about Toronto condo property management.">
+  <meta name="theme-color" content="#0A0A0A">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" type="image/jpeg" href="images/centrekey-logo.jpeg">
+
+  <style>
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: clamp(2rem, 6vw, 6rem);
+      align-items: start;
+    }
+    @media (max-width: 880px) { .contact-grid { grid-template-columns: 1fr; } }
+
+    .contact-info-block {
+      padding: 2rem 0;
+      border-top: 1px solid var(--fog);
+    }
+    .contact-info-block:last-child { border-bottom: 1px solid var(--fog); }
+    .contact-info-label {
+      font-size: 0.75rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--ash);
+      margin-bottom: 0.5rem;
+    }
+    .contact-info-value {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      color: var(--ink);
+      font-weight: 400;
+    }
+    .contact-info-value a:hover { color: var(--accent); }
+    .contact-info-detail {
+      font-size: 0.9375rem;
+      color: var(--graphite);
+      margin-top: 0.5rem;
+      line-height: 1.6;
+    }
+
+    .faq-item {
+      border-top: 1px solid var(--fog);
+      padding: 1.75rem 0;
+      cursor: pointer;
+    }
+    .faq-item:last-child { border-bottom: 1px solid var(--fog); }
+    .faq-q {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 2rem;
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 400;
+      color: var(--ink);
+    }
+    .faq-q::after {
+      content: '+';
+      font-size: 1.75rem;
+      line-height: 0.6;
+      color: var(--accent);
+      transition: transform 0.3s var(--ease-out);
+      flex-shrink: 0;
+    }
+    .faq-item[open] .faq-q::after {
+      transform: rotate(45deg);
+    }
+    .faq-a {
+      margin-top: 1rem;
+      max-width: 64ch;
+      color: var(--graphite);
+      line-height: 1.7;
+    }
+    summary { list-style: none; }
+    summary::-webkit-details-marker { display: none; }
+  </style>
+
+  <meta property="og:image" content="https://centrekey.com/images/og-share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:locale:alternate" content="fr_CA">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://centrekey.com/images/og-share.png">
+  <link rel="alternate" hreflang="en-ca" href="https://centrekey.com/contact.html">
+  <link rel="alternate" hreflang="fr-ca" href="https://centrekey.com/fr/index.html">
+  <link rel="alternate" hreflang="x-default" href="https://centrekey.com/contact.html">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["Organization", "RealEstateAgent", "ProfessionalService"],
+      "@id": "https://centrekey.com/#org",
+      "name": "CentreKey Property Management",
+      "alternateName": "CentreKey",
+      "url": "https://centrekey.com/",
+      "logo": "https://centrekey.com/images/centrekey-logo.jpeg",
+      "image": "https://centrekey.com/images/og-share.png",
+      "description": "Modern, technology-led condo property management for the GTA. Tenant placement, rent collection, maintenance, paralegal compliance, and full transparency reporting.",
+      "telephone": "+1-416-555-0000",
+      "email": "hello@centrekey.com",
+      "areaServed": [
+        { "@type": "City", "name": "Toronto" },
+        { "@type": "City", "name": "Etobicoke" },
+        { "@type": "City", "name": "North York" },
+        { "@type": "City", "name": "Scarborough" },
+        { "@type": "City", "name": "Mississauga" },
+        { "@type": "City", "name": "Oakville" },
+        { "@type": "City", "name": "Markham" },
+        { "@type": "City", "name": "Vaughan" },
+        { "@type": "City", "name": "Brampton" }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Toronto",
+        "addressRegion": "ON",
+        "addressCountry": "CA"
+      },
+      "knowsAbout": [
+        "Condo property management",
+        "Residential Tenancies Act compliance",
+        "Tenant screening",
+        "Rental income optimization",
+        "Landlord and Tenant Board"
+      ],
+      "sameAs": []
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://centrekey.com/#website",
+      "url": "https://centrekey.com/",
+      "name": "CentreKey",
+      "publisher": { "@id": "https://centrekey.com/#org" },
+      "inLanguage": ["en-CA", "fr-CA"]
+    }
+  ]
+}
+</script>
+
+  <script src="js/analytics.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand" aria-label="CentreKey home">
+        <img src="images/centrekey-logo.jpeg" alt="CentreKey" class="brand-logo">
+      </a>
+      <nav aria-label="Primary">
+        <ul class="primary-nav">
+          <li><a href="owners.html">For Owners</a></li>
+          <li><a href="realtors.html">For Realtors</a></li>
+          <li><a href="areas/index.html">Areas</a></li>
+          <li><a href="resources/index.html">Resources</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+      <div class="header-cta">
+        <a href="contact.html" class="btn btn--outline" style="border-color: var(--accent); color: var(--accent);">Contact</a>
+        <a href="owners.html#evaluation" class="btn btn--accent">Free Evaluation</a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <a href="#" class="lang-link is-active" aria-current="true" hreflang="en">EN</a>
+          <a href="fr/index.html" class="lang-link" hreflang="fr">FR</a>
+        </div>
+      </div>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" aria-hidden="true">
+    <ul>
+      <li><a href="owners.html">For Owners</a></li>
+      <li><a href="realtors.html">For Realtors</a></li>
+      <li><a href="areas/index.html">Areas</a></li>
+      <li><a href="resources/index.html">Resources</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="header-cta">
+      <a href="owners.html#evaluation" class="btn btn--accent btn--lg">Free Evaluation</a>
+    </div>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <a href="#" class="lang-link is-active" aria-current="true" hreflang="en">EN</a>
+        <a href="fr/index.html" class="lang-link" hreflang="fr">FR</a>
+      </div>
+
+  <main id="main" tabindex="-1">
+  </div>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero hero--medium hero--light">
+    <div class="hero-bg">
+      <img src="images/photos/222-bright-modern-minimalist.jpg"
+           alt="CentreKey office reception">
+    </div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <span class="eyebrow reveal">Get in touch</span>
+      <h1 class="display-lg reveal reveal-delay-1">
+        One inbox.<br>
+        <em>One specialist.</em><br>
+        One direct response.
+      </h1>
+      <p class="hero-sub reveal reveal-delay-2">
+        Tell us what you're working on — owner inquiry, partnership, general question, or media request. The right person will write back, usually within one business day.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT INFO + FORMS ============ -->
+  <section>
+    <div class="container">
+      <div class="contact-grid">
+        <!-- Contact info -->
+        <aside class="reveal">
+          <span class="eyebrow">Reach us</span>
+          <h2 class="display-sm" style="margin-top: 1rem; margin-bottom: 2rem;">All the ways to start a conversation.</h2>
+
+          <div class="contact-info-block">
+            <div class="contact-info-label">— General Inquiries</div>
+            <div class="contact-info-value">
+              <a href="mailto:hello@centrekey.com">hello@centrekey.com</a>
+            </div>
+            <p class="contact-info-detail">For media, press, careers, vendor partnerships, or anything that doesn't fit a category below.</p>
+          </div>
+
+          <div class="contact-info-block">
+            <div class="contact-info-label">— Owner Support</div>
+            <div class="contact-info-value">
+              <a href="mailto:owners@centrekey.com">owners@centrekey.com</a>
+            </div>
+            <p class="contact-info-detail">Existing CentreKey owners — for service requests, statements, lease questions, or to book a portfolio review with your specialist.</p>
+          </div>
+
+          <div class="contact-info-block">
+            <div class="contact-info-label">— Realtor Partnerships</div>
+            <div class="contact-info-value">
+              <a href="mailto:partners@centrekey.com">partners@centrekey.com</a>
+            </div>
+            <p class="contact-info-detail">Active realtors interested in referring investor clients or learning about the CentreKey partner program.</p>
+          </div>
+
+          <div class="contact-info-block">
+            <div class="contact-info-label">— Phone</div>
+            <div class="contact-info-value">
+              <a href="tel:+14165550000">(416) 555&#8209;0000</a>
+            </div>
+            <p class="contact-info-detail">Monday–Friday, 9&nbsp;a.m. – 6&nbsp;p.m. Eastern. After-hours emergency line is available to existing owners and tenants.</p>
+          </div>
+
+          <div class="contact-info-block">
+            <div class="contact-info-label">— Office</div>
+            <div class="contact-info-value">Toronto, Ontario</div>
+            <p class="contact-info-detail">By appointment only. Get in touch and we'll arrange the right setting for the conversation.</p>
+          </div>
+        </aside>
+
+        <!-- Tabbed forms -->
+        <div class="reveal reveal-delay-1" data-tabs>
+          <span class="eyebrow">Send a message</span>
+          <h2 class="display-sm" style="margin-top: 1rem; margin-bottom: 2rem;">Pick the form that fits.</h2>
+
+          <div class="form-tabs">
+            <button class="form-tab is-active" data-target="form-general">General</button>
+            <button class="form-tab" data-target="form-owner">Owner Inquiry</button>
+            <button class="form-tab" data-target="form-realtor">Realtor</button>
+          </div>
+
+          <!-- General form -->
+          <div id="form-general" class="form-pane is-active">
+            <form class="form" data-form>
+            <div class="sr-only" aria-hidden="true">
+              <label for="company-hp">Company (do not fill)</label>
+              <input id="company-hp" type="text" name="company" tabindex="-1" autocomplete="off">
+            </div>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="g-fname">First Name</label>
+                  <input id="g-fname" name="firstName" type="text" required>
+                </div>
+                <div class="form-field">
+                  <label for="g-lname">Last Name</label>
+                  <input id="g-lname" name="lastName" type="text" required>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="g-email">Email</label>
+                  <input id="g-email" name="email" type="email" required>
+                </div>
+                <div class="form-field">
+                  <label for="g-phone">Phone (optional)</label>
+                  <input id="g-phone" name="phone" type="tel">
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="g-topic">Topic</label>
+                <select id="g-topic" name="topic">
+                  <option>Press / Media</option>
+                  <option>Career inquiry</option>
+                  <option>Vendor / Partner</option>
+                  <option>Tenant question</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="g-msg">Message</label>
+                <textarea id="g-msg" name="message" rows="4" required></textarea>
+              </div>
+              <button type="submit" class="btn btn--accent btn--lg" style="margin-top: 1rem; align-self: flex-start;">Send Message <span class="btn-arrow" aria-hidden="true">→</span></button>
+              <p class="form-status" style="font-size: 0.875rem;"></p>
+            </form>
+          </div>
+
+          <!-- Owner form -->
+          <div id="form-owner" class="form-pane">
+            <form class="form" data-form>
+            <div class="sr-only" aria-hidden="true">
+              <label for="company-hp">Company (do not fill)</label>
+              <input id="company-hp" type="text" name="company" tabindex="-1" autocomplete="off">
+            </div>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="o-fname">First Name</label>
+                  <input id="o-fname" name="firstName" type="text" required>
+                </div>
+                <div class="form-field">
+                  <label for="o-lname">Last Name</label>
+                  <input id="o-lname" name="lastName" type="text" required>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="o-email">Email</label>
+                  <input id="o-email" name="email" type="email" required>
+                </div>
+                <div class="form-field">
+                  <label for="o-phone">Phone</label>
+                  <input id="o-phone" name="phone" type="tel" required>
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="o-prop">Property Address</label>
+                <input id="o-prop" name="propertyAddress" type="text" placeholder="Building, address, unit #">
+              </div>
+              <div class="form-field">
+                <label for="o-status">I am</label>
+                <select id="o-status" name="status">
+                  <option>Considering CentreKey for the first time</option>
+                  <option>An existing CentreKey owner</option>
+                  <option>Switching from another property manager</option>
+                  <option>A pre-construction owner</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="o-msg">How can we help?</label>
+                <textarea id="o-msg" name="message" rows="4" required></textarea>
+              </div>
+              <button type="submit" class="btn btn--accent btn--lg" style="margin-top: 1rem; align-self: flex-start;">Send Owner Inquiry <span class="btn-arrow" aria-hidden="true">→</span></button>
+              <p class="form-status" style="font-size: 0.875rem;"></p>
+            </form>
+          </div>
+
+          <!-- Realtor form -->
+          <div id="form-realtor" class="form-pane">
+            <form class="form" data-form>
+            <div class="sr-only" aria-hidden="true">
+              <label for="company-hp">Company (do not fill)</label>
+              <input id="company-hp" type="text" name="company" tabindex="-1" autocomplete="off">
+            </div>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="rl-fname">First Name</label>
+                  <input id="rl-fname" name="firstName" type="text" required>
+                </div>
+                <div class="form-field">
+                  <label for="rl-lname">Last Name</label>
+                  <input id="rl-lname" name="lastName" type="text" required>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="rl-email">Email</label>
+                  <input id="rl-email" name="email" type="email" required>
+                </div>
+                <div class="form-field">
+                  <label for="rl-brokerage">Brokerage</label>
+                  <input id="rl-brokerage" name="brokerage" type="text" required>
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="rl-purpose">I'd like to</label>
+                <select id="rl-purpose" name="purpose">
+                  <option>Learn about the partner program</option>
+                  <option>Refer a specific client now</option>
+                  <option>Discuss a portfolio of clients</option>
+                  <option>Explore a co-marketing opportunity</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="rl-msg">Tell us more</label>
+                <textarea id="rl-msg" name="message" rows="4"></textarea>
+              </div>
+              <button type="submit" class="btn btn--accent btn--lg" style="margin-top: 1rem; align-self: flex-start;">Send Realtor Inquiry <span class="btn-arrow" aria-hidden="true">→</span></button>
+              <p class="form-status" style="font-size: 0.875rem;"></p>
+              <p style="font-size: 0.8125rem; color: var(--ash); margin-top: 0.5rem;">
+                Want to refer a specific client right now? Use our <a href="realtors.html#refer" style="border-bottom: 1px solid var(--accent); color: var(--accent);">dedicated referral form</a>.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="bg-paper">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Frequently asked</span>
+        <h2 class="display-md">Questions we hear most often<br>from owners considering the switch.</h2>
+      </div>
+
+      <div style="max-width: 800px;" class="reveal">
+        <details class="faq-item">
+          <summary class="faq-q">What does CentreKey charge?</summary>
+          <p class="faq-a">Our pricing is structured around a transparent, all-inclusive monthly management fee — typically a percentage of collected rent — with separate, optional fees for one-time services like new lease placement and lease renewal. There are no setup fees, hidden monthly add-ons, or markup on maintenance invoices. Your specialist will walk you through the full fee schedule during the free evaluation.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-q">How quickly can you take over my unit from another manager?</summary>
+          <p class="faq-a">In most cases we can transition a property within 30 days, including formal notice to your existing manager, document handover, tenant introduction, and full set-up in our owner portal. We've handled hundreds of mid-tenancy transitions; the tenant experience is seamless.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-q">Do you manage units in pre-construction or interim occupancy?</summary>
+          <p class="faq-a">Yes. Pre-construction strategy is one of the most under-served parts of this market — when to lease, how to handle interim occupancy, what to do at registration. CentreKey works with developers' purchasers from the moment of closing through the first full lease cycle. Talk to us as early as possible; the earliest decisions matter most.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-q">What if my tenant stops paying rent?</summary>
+          <p class="faq-a">CentreKey handles the entire process: missed-rent notification, formal N4 notice on day 15, ongoing tenant communication, and an L1 application to the Landlord and Tenant Board if matters escalate. Our in-house paralegal team handles LTB filings and hearings. You'll be kept informed at every step, but the operational work is fully on us.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-q">Can I review and approve maintenance work before it happens?</summary>
+          <p class="faq-a">Yes. Every owner sets a pre-approved repair threshold during onboarding — anything below that dollar amount we handle directly, anything above triggers a quote and your written approval. Emergency situations (active leak, no heat, etc.) are addressed first and reported immediately.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-q">How does the owner portal work?</summary>
+          <p class="faq-a">Sign in from any device. You'll see your live financial dashboard, every transaction in real time, every photo from inspections and repairs, your lease and amendment documents, monthly statements, year-end tax pack, and a maintenance request log. Most owners check it once or twice a month; some check daily. Both are normal.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-q">Are you licensed and insured?</summary>
+          <p class="faq-a">Yes. CentreKey operates fully in compliance with Ontario's regulatory framework for property management, including trust account requirements and mandatory insurance coverage. We are happy to share documentation during the evaluation conversation.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+  </main>
+
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="images/centrekey-logo.jpeg" alt="CentreKey">
+          <p class="footer-tagline">Modern condo property management for the GTA — built around your returns.</p>
+          <address class="footer-contact" style="font-style: normal;">
+            Toronto, Ontario<br>
+            <a href="tel:+14165550000">(416) 555&#8209;0000</a><br>
+            <a href="mailto:hello@centrekey.com">hello@centrekey.com</a>
+          </address>
+        </div>
+        <div class="footer-col">
+          <h4>For Owners</h4>
+          <ul>
+            <li><a href="owners.html">Owner Hub</a></li>
+            <li><a href="owners.html#evaluation">Free Evaluation</a></li>
+            <li><a href="owners.html#paralegal">From the Paralegal Desk</a></li>
+            <li><a href="contact.html">Customer Service</a></li>
+            <li><a href="testimonials.html">Owner Testimonials</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="realtors.html">Realtors</a></li>
+            <li><a href="areas/index.html">Service Areas</a></li>
+            <li><a href="resources/index.html">Resources</a></li>
+            <li><a href="careers.html">Careers</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="resources/index.html">Legal &amp; Compliance</a></li>
+            <li><a href="resources/index.html">Financial &amp; Tax</a></li>
+            <li><a href="resources/index.html">Tenant Management</a></li>
+            <li><a href="resources/index.html">Investment Strategies</a></li>
+            <li><a href="resources/index.html">Risk &amp; Insurance</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 CentreKey Property Management Inc. All rights reserved.</span>
+        <ul class="footer-bottom-links">
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Use</a></li>
+          <li><a href="accessibility.html">Accessibility</a></li>
+          <li><a href="tenants.html">For Tenants</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

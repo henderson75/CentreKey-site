@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ontario RTA: A Condo Owner's Complete Guide — CentreKey</title>
+  <meta name="description" content="A plain-English guide to Ontario's Residential Tenancies Act for GTA condo owners — your rights, obligations, and the procedural rules that disproportionately determine LTB outcomes.">
+  <meta name="theme-color" content="#0A0A0A">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="icon" type="image/jpeg" href="../images/centrekey-logo.jpeg">
+
+  <style>
+    .breadcrumb {
+      font-size: 0.8125rem;
+      color: var(--ash);
+      letter-spacing: 0.04em;
+      margin-bottom: 1.5rem;
+    }
+    .breadcrumb a { color: var(--graphite); }
+    .breadcrumb a:hover { color: var(--accent); }
+    .breadcrumb-sep { margin: 0 0.5rem; color: var(--mist); }
+
+    .article-hero-image {
+      width: 100%;
+      max-height: 520px;
+      object-fit: cover;
+      margin-block: 0;
+    }
+
+    .key-takeaways {
+      background: var(--paper);
+      border-left: 3px solid var(--accent);
+      padding: 2rem 2rem;
+      margin-block: 2.5rem;
+      max-width: 68ch !important;
+    }
+    .key-takeaways h4 {
+      font-family: var(--font-ui);
+      font-size: 0.75rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 1rem;
+    }
+    .key-takeaways ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 !important;
+      max-width: none !important;
+    }
+    .key-takeaways li {
+      padding: 0.625rem 0;
+      border-top: 1px solid var(--fog);
+      font-size: 0.9375rem !important;
+      line-height: 1.55;
+    }
+    .key-takeaways li:first-child { border-top: none; padding-top: 0; }
+    .key-takeaways li:last-child { padding-bottom: 0; }
+
+    .article-cta {
+      background: var(--ink);
+      color: var(--white);
+      padding: 3rem 2.5rem;
+      margin-block: 3rem;
+      max-width: 68ch !important;
+      text-align: center;
+    }
+    .article-cta h3 {
+      color: var(--white);
+      font-size: 1.75rem;
+      font-weight: 400;
+      margin-bottom: 1rem;
+      max-width: none !important;
+      text-align: center;
+    }
+    .article-cta p {
+      color: rgba(255,255,255,0.75) !important;
+      margin-bottom: 1.5rem !important;
+      font-size: 1rem !important;
+    }
+
+    .related-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1px;
+      background: var(--fog);
+      border: 1px solid var(--fog);
+      margin-top: 3rem;
+    }
+    .related-card {
+      background: var(--white);
+      padding: 1.75rem 1.5rem;
+      transition: background 0.25s;
+    }
+    .related-card:hover { background: var(--paper); }
+    .related-card-cat {
+      font-size: 0.6875rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
+    .related-card h4 {
+      font-family: var(--font-display);
+      font-size: 1.125rem;
+      font-weight: 400;
+      color: var(--ink);
+      line-height: 1.25;
+    }
+
+    .toc-callout {
+      background: var(--snow);
+      padding: 1.5rem 1.75rem;
+      max-width: 68ch !important;
+      margin-block: 2rem;
+    }
+    .toc-callout h4 {
+      font-family: var(--font-ui);
+      font-size: 0.75rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--graphite);
+      margin-bottom: 0.875rem;
+    }
+    .toc-callout ol {
+      margin: 0 !important;
+      padding-left: 1.25rem;
+      max-width: none !important;
+    }
+    .toc-callout li {
+      font-size: 0.9375rem !important;
+      line-height: 1.7 !important;
+      color: var(--graphite);
+    }
+    .toc-callout a {
+      color: var(--graphite);
+      border-bottom: 1px dotted var(--mist);
+    }
+    .toc-callout a:hover {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+  </style>
+
+  <meta property="og:image" content="https://centrekey.com/images/og-share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:locale:alternate" content="fr_CA">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://centrekey.com/images/og-share.png">
+  <link rel="alternate" hreflang="en-ca" href="https://centrekey.com/resources/ontario-rta-guide.html">
+  <link rel="alternate" hreflang="fr-ca" href="https://centrekey.com/fr/index.html">
+  <link rel="alternate" hreflang="x-default" href="https://centrekey.com/resources/ontario-rta-guide.html">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["Organization", "RealEstateAgent", "ProfessionalService"],
+      "@id": "https://centrekey.com/#org",
+      "name": "CentreKey Property Management",
+      "alternateName": "CentreKey",
+      "url": "https://centrekey.com/",
+      "logo": "https://centrekey.com/images/centrekey-logo.jpeg",
+      "image": "https://centrekey.com/images/og-share.png",
+      "description": "Modern, technology-led condo property management for the GTA. Tenant placement, rent collection, maintenance, paralegal compliance, and full transparency reporting.",
+      "telephone": "+1-416-555-0000",
+      "email": "hello@centrekey.com",
+      "areaServed": [
+        { "@type": "City", "name": "Toronto" },
+        { "@type": "City", "name": "Etobicoke" },
+        { "@type": "City", "name": "North York" },
+        { "@type": "City", "name": "Scarborough" },
+        { "@type": "City", "name": "Mississauga" },
+        { "@type": "City", "name": "Oakville" },
+        { "@type": "City", "name": "Markham" },
+        { "@type": "City", "name": "Vaughan" },
+        { "@type": "City", "name": "Brampton" }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Toronto",
+        "addressRegion": "ON",
+        "addressCountry": "CA"
+      },
+      "knowsAbout": [
+        "Condo property management",
+        "Residential Tenancies Act compliance",
+        "Tenant screening",
+        "Rental income optimization",
+        "Landlord and Tenant Board"
+      ],
+      "sameAs": []
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://centrekey.com/#website",
+      "url": "https://centrekey.com/",
+      "name": "CentreKey",
+      "publisher": { "@id": "https://centrekey.com/#org" },
+      "inLanguage": ["en-CA", "fr-CA"]
+    }
+  ]
+}
+</script>
+
+  <script src="../js/analytics.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../index.html" class="brand" aria-label="CentreKey home">
+        <img src="../images/centrekey-logo.jpeg" alt="CentreKey" class="brand-logo">
+      </a>
+      <nav aria-label="Primary">
+        <ul class="primary-nav">
+          <li><a href="../owners.html">For Owners</a></li>
+          <li><a href="../realtors.html">For Realtors</a></li>
+          <li><a href="../areas/index.html">Areas</a></li>
+          <li><a href="index.html" class="is-active">Resources</a></li>
+          <li><a href="../about.html">About</a></li>
+        </ul>
+      </nav>
+      <div class="header-cta">
+        <a href="../contact.html" class="btn btn--outline">Contact</a>
+        <a href="../owners.html#evaluation" class="btn btn--accent">Free Evaluation</a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <a href="#" class="lang-link is-active" aria-current="true" hreflang="en">EN</a>
+          <a href="../fr/index.html" class="lang-link" hreflang="fr">FR</a>
+        </div>
+      </div>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" aria-hidden="true">
+    <ul>
+      <li><a href="../owners.html">For Owners</a></li>
+      <li><a href="../realtors.html">For Realtors</a></li>
+      <li><a href="../areas/index.html">Areas</a></li>
+      <li><a href="index.html">Resources</a></li>
+      <li><a href="../about.html">About</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+    <div class="header-cta">
+      <a href="../owners.html#evaluation" class="btn btn--accent btn--lg">Free Evaluation</a>
+    </div>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <a href="#" class="lang-link is-active" aria-current="true" hreflang="en">EN</a>
+        <a href="../fr/index.html" class="lang-link" hreflang="fr">FR</a>
+      </div>
+
+  <main id="main" tabindex="-1">
+  </div>
+
+  <!-- ============ ARTICLE HEADER ============ -->
+  <article>
+    <header class="article-header">
+      <div class="container-prose">
+        <div class="breadcrumb reveal">
+          <a href="../index.html">CentreKey</a>
+          <span class="breadcrumb-sep">/</span>
+          <a href="index.html">Resources</a>
+          <span class="breadcrumb-sep">/</span>
+          <span>Legal &amp; Compliance</span>
+        </div>
+        <div class="article-meta reveal reveal-delay-1">
+          <span>Legal &amp; Compliance</span>
+          <span>·</span>
+          <span>Guide</span>
+          <span>·</span>
+          <span>12 min read</span>
+        </div>
+        <h1 class="article-title reveal reveal-delay-2">
+          Ontario RTA:<br>
+          <em>a condo owner's</em><br>
+          complete guide.
+        </h1>
+        <p class="lead reveal reveal-delay-3" style="max-width: 56ch;">
+          Most landlord losses at the Landlord and Tenant Board come from preventable procedural errors — not bad luck. Here's a plain-English walkthrough of the parts of Ontario's <em>Residential Tenancies Act</em> that matter most for GTA condo investors.
+        </p>
+      </div>
+    </header>
+
+    <!-- Hero image -->
+    <img class="article-hero-image" src="../images/photos/361-ontario-toronto-legal.jpg" alt="Ontario legal references on a desk">
+
+    <!-- ============ ARTICLE BODY ============ -->
+    <div class="article-body">
+      <div class="container-prose">
+
+        <p>The <em>Residential Tenancies Act, 2006</em> ("RTA") is the single most consequential piece of legislation in an Ontario condo investor's life. It governs your relationship with your tenant, your obligations as a landlord, your rights when something goes wrong, and — most importantly — the procedural rules you must follow to enforce any of it.</p>
+
+        <p>This guide is a working reference for GTA condo owners. It isn't legal advice; for matters involving an active dispute or hearing, you should consult a paralegal or lawyer (CentreKey owners get direct access to in-house paralegal expertise). But for the everyday questions that owners face, the material below covers what you need to know.</p>
+
+        <div class="toc-callout">
+          <h4>What this guide covers</h4>
+          <ol>
+            <li><a href="#what-rta-covers">What the RTA actually covers — and what it doesn't</a></li>
+            <li><a href="#standard-lease">The Ontario Standard Lease and what's negotiable</a></li>
+            <li><a href="#rent-increases">Rent increase rules and the 2026 guideline</a></li>
+            <li><a href="#entry">Entry, inspections, and the 24-hour notice rule</a></li>
+            <li><a href="#non-payment">Non-payment of rent: the N4 to L1 process</a></li>
+            <li><a href="#termination">Termination notices: N12, N13, and the legitimate uses</a></li>
+            <li><a href="#mistakes">The five procedural mistakes landlords make most often</a></li>
+          </ol>
+        </div>
+
+        <h2 id="what-rta-covers">1. What the RTA actually covers</h2>
+        <p>The RTA applies to most residential rental relationships in Ontario, including condominium units rented to a tenant. It sets out the legal framework for tenancy creation, rent payment, maintenance obligations, dispute resolution, and termination — and it gives the Landlord and Tenant Board ("LTB") the authority to adjudicate disputes.</p>
+        <p>What it doesn't cover: short-term rentals (Airbnb-style stays), commercial tenancies, owner-occupied situations where the tenant shares the kitchen or bathroom with the owner, and certain transitional housing arrangements. If you're operating a short-term rental, you're under municipal short-term rental rules — not the RTA.</p>
+
+        <blockquote>The single biggest misconception we encounter: owners who assume the RTA "doesn't really apply" to a condo because the unit is owner-occupied between leases. As soon as you have a tenant under a lease, the RTA applies in full.</blockquote>
+
+        <h2 id="standard-lease">2. The Ontario Standard Lease</h2>
+        <p>Since April 30, 2018, almost all Ontario residential leases must use the Ontario Standard Lease form. It's a fillable, government-issued template that covers the essentials: parties, property, term, rent, services and utilities, deposit, and signatures.</p>
+        <p>What you <em>can</em> do: add an addendum with additional terms — pet rules, smoking policy, condo board rules, etc. — but those additional terms cannot conflict with the RTA. A clause saying "no children" or "no overnight guests," for instance, is unenforceable.</p>
+        <p>What you <em>can't</em> do: use a non-standard lease form. If you fail to provide a Standard Lease within 21 days of a written request from the tenant, the tenant may withhold one month's rent.</p>
+
+        <h3>Most-overlooked clauses in the addendum</h3>
+        <ul>
+          <li><strong>Tenant insurance requirement.</strong> Ontario doesn't mandate tenant insurance, but your lease can — and we strongly recommend it.</li>
+          <li><strong>Condo board rules incorporation.</strong> Reference the condo declaration, by-laws, and rules so the tenant is bound to them through the lease.</li>
+          <li><strong>Smoking, recording devices, and short-term sub-letting.</strong> Each is enforceable when worded carefully.</li>
+          <li><strong>Move-in / move-out condition documentation.</strong> Establish the photographic baseline for security deposit disputes.</li>
+        </ul>
+
+        <h2 id="rent-increases">3. Rent increases &amp; the 2026 guideline</h2>
+        <p>Ontario sets an annual rent increase guideline — the maximum percentage by which a landlord can raise rent on a non-exempt unit each year. <strong>The 2026 guideline is 2.5%.</strong></p>
+        <p>To raise rent in compliance with the RTA, the landlord must:</p>
+        <ul>
+          <li>Provide the tenant with at least <strong>90 days' written notice</strong> using <strong>Form N1</strong>.</li>
+          <li>Wait at least 12 months from the start of the tenancy or the last increase.</li>
+          <li>Apply an increase no greater than the guideline (unless the unit is guideline-exempt or you've applied for an Above-Guideline Increase).</li>
+        </ul>
+
+        <div class="key-takeaways">
+          <h4>Building exemption — the key carve-out</h4>
+          <ul>
+            <li>Buildings first occupied on or after <strong>November 15, 2018</strong> are exempt from the rent increase guideline.</li>
+            <li>For exempt units, you can raise rent by any amount — but the 90-day N1 notice rule still applies.</li>
+            <li>This exemption applies to the building's first occupancy date, not the date you bought your unit.</li>
+            <li>Many newer downtown Toronto condos qualify; if in doubt, check with a paralegal before pricing your renewal strategy.</li>
+          </ul>
+        </div>
+
+        <h2 id="entry">4. Entry, inspections, and the 24-hour rule</h2>
+        <p>This is the rule landlords break most often, usually unintentionally.</p>
+        <p>Under section 27 of the RTA, a landlord may only enter a rented unit:</p>
+        <ul>
+          <li>With the tenant's consent at the time of entry, or</li>
+          <li>With at least <strong>24 hours' written notice</strong>, between 8&nbsp;a.m. and 8&nbsp;p.m., for one of the specific reasons set out in the Act (repairs, inspections, showings during the last 90 days of a tenancy, etc.), or</li>
+          <li>In an emergency.</li>
+        </ul>
+        <p>The 24-hour notice must be in writing, must specify the reason for entry, and must specify the time of entry within the 8 a.m. – 8 p.m. window. A text message can satisfy the "in writing" requirement; a phone call cannot.</p>
+
+        <h2 id="non-payment">5. Non-payment of rent: N4 to L1</h2>
+        <p>If your tenant misses rent, here's the timeline:</p>
+
+        <h3>Day 1 — Rent is due, rent is not paid</h3>
+        <p>Most leases set rent due on the 1st of the month. If the rent isn't received by end-of-day on the due date, the tenant is technically in breach.</p>
+
+        <h3>Day 2+ — Issue an N4 Notice</h3>
+        <p>The N4 ("Notice to End your Tenancy Early for Non-payment of Rent") gives the tenant <strong>14 days</strong> to either pay the arrears in full or vacate. The N4 must specify the exact amount owed and the period it covers. An incorrectly calculated N4 is invalid — and a fresh, properly drafted notice has to be served, restarting the clock.</p>
+
+        <h3>Day 16+ — File an L1 Application</h3>
+        <p>If the tenant hasn't paid by day 14, you can file an L1 application with the LTB to terminate the tenancy and collect arrears. Filing fees apply. Wait times vary — historically months, now improved but still material.</p>
+
+        <h3>Hearing &amp; Order</h3>
+        <p>At the hearing, the LTB may issue an order for payment, an eviction, or both. Even if the tenant pays the full arrears before the hearing, the order may still issue if the LTB finds the tenant has a pattern of late payment.</p>
+
+        <h2 id="termination">6. Termination notices: N12, N13, and the legitimate uses</h2>
+        <p>The most powerful — and most-abused — landlord notices are the N12 (personal use by landlord, immediate family member, or purchaser) and the N13 (major repairs, demolition, or conversion).</p>
+        <p>Both notices require:</p>
+        <ul>
+          <li><strong>60 days' written notice</strong> ending on the last day of the rental period.</li>
+          <li>A genuine, good-faith reason that matches the form.</li>
+          <li>Compensation to the tenant — generally <strong>one month's rent</strong> for an N12, and varying amounts for an N13.</li>
+        </ul>
+        <p>If the LTB later determines that an N12 was filed in bad faith — for example, the unit was re-listed for rent within 12 months — significant penalties apply, including potential lifetime bans on rent increases and substantial fines.</p>
+
+        <h2 id="mistakes">7. The five procedural mistakes landlords make most often</h2>
+        <ol>
+          <li><strong>Improper service of notices.</strong> Email is generally not a valid service method for RTA notices unless the tenant has agreed to it in writing. Hand delivery, mail, or under-the-door delivery (with proper documentation) are the safe methods.</li>
+          <li><strong>Incorrect arrears calculations on N4 notices.</strong> A wrong number — even by a few dollars — voids the notice. The LTB will require you to start over.</li>
+          <li><strong>Missing the 90-day window for rent increases.</strong> Notice served 89 days before the increase date is invalid; the increase cannot take effect until a fresh, fully-compliant notice has run its 90 days.</li>
+          <li><strong>Inadequate documentation of entry notices.</strong> Verbal notice doesn't qualify. Keep a written record (text, email, or written note) for every entry.</li>
+          <li><strong>Filing N12 notices without a genuine intent to occupy.</strong> The LTB now scrutinizes these heavily. Bad-faith findings carry meaningful penalties.</li>
+        </ol>
+
+        <h2>The honest summary</h2>
+        <p>The RTA isn't actually a complicated piece of legislation. The complications come from procedure — the form numbers, the timing windows, the documentation standards. Owners who keep clean documentation almost always succeed at the LTB. Owners who don't, almost always lose, regardless of the underlying merits.</p>
+        <p>This is one of the reasons we exist. Procedural compliance shouldn't be the thing that determines whether your investment performs.</p>
+
+        <div class="article-cta">
+          <h3>Need help applying any of this?</h3>
+          <p>CentreKey owners get direct access to in-house paralegal expertise — for a baseline fixed monthly fee, not retainer rates. From notice drafting to LTB representation, we handle the procedural compliance so you don't have to.</p>
+          <a href="../owners.html#evaluation" class="btn btn--accent">Talk to a Specialist <span class="btn-arrow" aria-hidden="true">→</span></a>
+        </div>
+
+        <p style="font-size: 0.8125rem; color: var(--ash); margin-top: 3rem; text-align: center;"><em>This article is general information for GTA condo owners and is not legal advice. For matters involving an active dispute, a paralegal or lawyer should review your specific circumstances.</em></p>
+
+      </div>
+    </div>
+  </article>
+
+  <!-- ============ RELATED ARTICLES ============ -->
+  <section style="padding-bottom: 6rem;">
+    <div class="container-narrow">
+      <div class="section-head reveal">
+        <span class="eyebrow">Continue reading</span>
+        <h2 class="display-sm">Related guides for condo owners.</h2>
+      </div>
+
+      <div class="related-grid reveal">
+        <a href="#" class="related-card" style="text-decoration: none;">
+          <div class="related-card-cat">Legal &amp; Compliance</div>
+          <h4>2025–2026 Ontario rent increase guidelines</h4>
+        </a>
+        <a href="#" class="related-card" style="text-decoration: none;">
+          <div class="related-card-cat">Legal &amp; Compliance</div>
+          <h4>How to evict a tenant in Ontario</h4>
+        </a>
+        <a href="#" class="related-card" style="text-decoration: none;">
+          <div class="related-card-cat">Legal &amp; Compliance</div>
+          <h4>Ontario LTB notice forms guide</h4>
+        </a>
+        <a href="#" class="related-card" style="text-decoration: none;">
+          <div class="related-card-cat">Tenant Management</div>
+          <h4>Tenant screening best practices</h4>
+        </a>
+      </div>
+    </div>
+  </section>
+  </main>
+
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="../images/centrekey-logo.jpeg" alt="CentreKey">
+          <p class="footer-tagline">Modern condo property management for the GTA — built around your returns.</p>
+          <address class="footer-contact" style="font-style: normal;">
+            Toronto, Ontario<br>
+            <a href="tel:+14165550000">(416) 555&#8209;0000</a><br>
+            <a href="mailto:hello@centrekey.com">hello@centrekey.com</a>
+          </address>
+        </div>
+        <div class="footer-col">
+          <h4>For Owners</h4>
+          <ul>
+            <li><a href="../owners.html">Owner Hub</a></li>
+            <li><a href="../owners.html#evaluation">Free Evaluation</a></li>
+            <li><a href="../owners.html#paralegal">From the Paralegal Desk</a></li>
+            <li><a href="../contact.html">Customer Service</a></li>
+            <li><a href="../testimonials.html">Owner Testimonials</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="../about.html">About</a></li>
+            <li><a href="../realtors.html">Realtors</a></li>
+            <li><a href="../areas/index.html">Service Areas</a></li>
+            <li><a href="index.html">Resources</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="index.html">Legal &amp; Compliance</a></li>
+            <li><a href="index.html">Financial &amp; Tax</a></li>
+            <li><a href="index.html">Tenant Management</a></li>
+            <li><a href="index.html">Investment Strategies</a></li>
+            <li><a href="index.html">Risk &amp; Insurance</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 CentreKey Property Management Inc. All rights reserved.</span>
+        <ul class="footer-bottom-links">
+          <li><a href="../privacy.html">Privacy Policy</a></li>
+          <li><a href="../terms.html">Terms of Use</a></li>
+          <li><a href="../accessibility.html">Accessibility</a></li>
+          <li><a href="../tenants.html">For Tenants</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

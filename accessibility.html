@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessibility — CentreKey Property Management</title>
+  <meta name="description" content="CentreKey is committed to WCAG 2.1 AA accessibility standards in line with Ontario's AODA. How we build accessible experiences and how to report issues.">
+  <meta name="theme-color" content="#0A0A0A">
+
+  <meta property="og:image" content="https://centrekey.com/images/og-share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:locale:alternate" content="fr_CA">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://centrekey.com/images/og-share.png">
+
+  <link rel="alternate" hreflang="en-ca" href="https://centrekey.com/accessibility.html">
+  <link rel="alternate" hreflang="fr-ca" href="https://centrekey.com/fr/index.html">
+  <link rel="alternate" hreflang="x-default" href="https://centrekey.com/accessibility.html">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" type="image/jpeg" href="images/centrekey-logo.jpeg">
+  <script src="js/analytics.js" defer></script>
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@type":["Organization","RealEstateAgent","ProfessionalService"],"@id":"https://centrekey.com/#org","name":"CentreKey Property Management","alternateName":"CentreKey","url":"https://centrekey.com/","logo":"https://centrekey.com/images/centrekey-logo.jpeg","image":"https://centrekey.com/images/og-share.png","description":"Modern, technology-led condo property management for the GTA.","telephone":"+1-416-555-0000","email":"hello@centrekey.com","address":{"@type":"PostalAddress","addressLocality":"Toronto","addressRegion":"ON","addressCountry":"CA"}}
+</script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand" aria-label="CentreKey home">
+        <img src="images/centrekey-logo.jpeg" alt="CentreKey" class="brand-logo">
+      </a>
+      <nav aria-label="Primary">
+        <ul class="primary-nav">
+          <li><a href="owners.html">For Owners</a></li>
+          <li><a href="realtors.html">For Realtors</a></li>
+          <li><a href="areas/index.html">Areas</a></li>
+          <li><a href="resources/index.html">Resources</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+      <div class="header-cta">
+        <a href="contact.html" class="btn btn--outline">Contact</a>
+        <a href="owners.html#evaluation" class="btn btn--accent">Free Evaluation</a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <a href="#" class="lang-link is-active" aria-current="true" hreflang="en">EN</a>
+          <a href="fr/index.html" class="lang-link" hreflang="fr">FR</a>
+        </div>
+      </div>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" aria-hidden="true">
+    <ul>
+      <li><a href="owners.html">For Owners</a></li>
+      <li><a href="realtors.html">For Realtors</a></li>
+      <li><a href="areas/index.html">Areas</a></li>
+      <li><a href="resources/index.html">Resources</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="header-cta">
+      <a href="owners.html#evaluation" class="btn btn--accent btn--lg">Free Evaluation</a>
+    </div>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <a href="#" class="lang-link is-active" aria-current="true" hreflang="en">EN</a>
+      <a href="fr/index.html" class="lang-link" hreflang="fr">FR</a>
+    </div>
+  </div>
+
+  <main id="main" tabindex="-1">
+
+    <section class="article-header">
+      <div class="container-prose">
+        <div style="font-size: 0.8125rem; color: var(--ash); letter-spacing: 0.04em; margin-bottom: 1.5rem;">
+          <a href="index.html">CentreKey</a> &nbsp;/&nbsp; <span>Accessibility</span>
+        </div>
+        <h1 class="article-title">Accessibility.</h1>
+        <p class="lead" style="max-width: 56ch;">Our commitment to accessible digital experiences for everyone — and how to reach us if something falls short.</p>
+        <p style="font-size: 0.875rem; color: var(--ash); margin-top: 2rem;">Last updated: May 2026</p>
+      </div>
+    </section>
+
+    <section class="article-body">
+      <div class="container-prose">
+        <p>CentreKey is committed to ensuring that our digital experience is accessible to people with disabilities. This statement explains our approach, the accessibility features built into centrekey.com, and how to request alternative formats or report issues.</p>
+
+        <h2>1. Our commitment</h2>
+        <p>We design and operate this website with the goal of meeting the <strong>Web Content Accessibility Guidelines (WCAG) 2.1 at the AA conformance level</strong>, which is the standard required for many private-sector organizations under the <em>Accessibility for Ontarians with Disabilities Act, 2005</em> (AODA). Accessibility is treated as an ongoing engineering and design responsibility, not a one-time audit.</p>
+
+        <h2>2. Accessibility features built into this site</h2>
+        <ul>
+          <li><strong>Skip-to-main-content link</strong> available to keyboard users on every page</li>
+          <li><strong>Semantic HTML structure</strong> with proper heading hierarchy, landmark regions, and form labels</li>
+          <li><strong>Visible keyboard focus indicators</strong> on every interactive element</li>
+          <li><strong>Sufficient colour contrast</strong> — body text meets the 4.5:1 ratio required by WCAG AA, and interactive elements meet 3:1 against their adjacent colours</li>
+          <li><strong>Alternative text on every meaningful image</strong></li>
+          <li><strong>ARIA labels</strong> on icon-only buttons and on the language switcher</li>
+          <li><strong>Respects the <code>prefers-reduced-motion</code> setting</strong> — users who request reduced motion at the operating-system level get a static experience without scroll-triggered animations</li>
+          <li><strong>Full keyboard operability</strong> — every interactive element can be reached, focused, and activated using only the keyboard</li>
+          <li><strong>Mobile touch targets</strong> sized to the WCAG 2.5.5 minimum of 44 × 44 pixels</li>
+          <li><strong>Responsive zoom</strong> — content reflows cleanly at up to 200% browser zoom without loss of functionality</li>
+        </ul>
+
+        <h2>3. Known limitations</h2>
+        <p>We continue to identify and fix accessibility issues as we build out the site. Currently identified items being addressed:</p>
+        <ul>
+          <li>Some marketing imagery is generated by AI and may have generic alt text; we are progressively replacing these with original photography accompanied by descriptive alt text.</li>
+          <li>Video testimonials, when added, will include closed captions and full text transcripts.</li>
+          <li>Form submission confirmations are currently delivered as on-page text; we are evaluating ARIA live-region announcements for screen-reader users.</li>
+        </ul>
+
+        <h2>4. Accessibility for active CentreKey clients</h2>
+        <p>If you are a CentreKey client and require any of the following in an accessible alternative format, please contact your dedicated specialist or <a href="mailto:hello@centrekey.com">hello@centrekey.com</a>:</p>
+        <ul>
+          <li>Lease documents, addenda, or notices</li>
+          <li>Monthly statements or year-end financial summaries</li>
+          <li>Inspection reports or maintenance records</li>
+          <li>Any other communication or document we provide</li>
+        </ul>
+        <p>We will provide accessible formats — including large print, plain-text email, or accessible PDFs — at no additional cost and within a reasonable timeframe.</p>
+
+        <h2>5. Reporting an accessibility issue</h2>
+        <p>If you encounter an accessibility barrier on this website or in any communication from CentreKey, please tell us. We take accessibility feedback seriously and will respond within ten business days.</p>
+        <ul>
+          <li><strong>Email:</strong> <a href="mailto:accessibility@centrekey.com">accessibility@centrekey.com</a></li>
+          <li><strong>Phone:</strong> <a href="tel:+14165550000">(416) 555&#8209;0000</a></li>
+          <li><strong>Mail:</strong> CentreKey Property Management Inc., Toronto, Ontario</li>
+        </ul>
+        <p>Please describe the issue, the page or document where you encountered it, and the assistive technology you were using (if any). The more detail you can share, the faster we can respond.</p>
+
+        <h2>6. Formal accessibility plan</h2>
+        <p>Under the AODA, organizations of certain sizes must publish a multi-year accessibility plan. CentreKey's plan, when our staffing reaches the applicable threshold, will be available on this page. Until then, this statement reflects our voluntary commitment to the same standards.</p>
+
+        <h2>7. Conformance review</h2>
+        <p>This website undergoes accessibility review during major updates. The most recent review covered: keyboard operability, colour contrast, form labels, alt text, heading structure, and reduced-motion support. The next planned review will cover screen-reader testing with NVDA and VoiceOver.</p></div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="images/centrekey-logo.jpeg" alt="CentreKey">
+          <p class="footer-tagline">Modern condo property management for the GTA — built around your returns.</p>
+          <address class="footer-contact" style="font-style: normal;">
+            Toronto, Ontario<br>
+            <a href="tel:+14165550000">(416) 555&#8209;0000</a><br>
+            <a href="mailto:hello@centrekey.com">hello@centrekey.com</a>
+          </address>
+        </div>
+        <div class="footer-col">
+          <h4>For Owners</h4>
+          <ul>
+            <li><a href="owners.html">Owner Hub</a></li>
+            <li><a href="owners.html#evaluation">Free Evaluation</a></li>
+            <li><a href="owners.html#paralegal">From the Paralegal Desk</a></li>
+            <li><a href="contact.html">Customer Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="realtors.html">Realtors</a></li>
+            <li><a href="areas/index.html">Service Areas</a></li>
+            <li><a href="resources/index.html">Resources</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Use</a></li>
+            <li><a href="accessibility.html">Accessibility</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 CentreKey Property Management Inc. All rights reserved.</span>
+        <ul class="footer-bottom-links">
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Use</a></li>
+          <li><a href="accessibility.html">Accessibility</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

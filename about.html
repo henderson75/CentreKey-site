@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — CentreKey Property Management</title>
+  <meta name="description" content="CentreKey was founded by GTA condo industry veterans to bring transparency, technology, and accountability to Toronto's condo property management market.">
+  <meta name="theme-color" content="#0A0A0A">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" type="image/jpeg" href="images/centrekey-logo.jpeg">
+
+  <style>
+    /* About page-specific */
+    .story-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(2rem, 6vw, 6rem);
+      align-items: start;
+    }
+    @media (max-width: 880px) { .story-grid { grid-template-columns: 1fr; } }
+
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2rem;
+      margin-top: 4rem;
+    }
+    .value-card {
+      padding: 2rem 0;
+      border-top: 1px solid var(--fog);
+    }
+    .value-num {
+      font-family: var(--font-display);
+      font-size: 0.75rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 1rem;
+      display: block;
+    }
+    .value-card h3 {
+      font-size: 1.375rem;
+      font-weight: 400;
+      margin-bottom: 0.75rem;
+    }
+    .value-card p {
+      color: var(--ash);
+      font-size: 0.9375rem;
+      line-height: 1.6;
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 2rem;
+      margin-top: 4rem;
+    }
+    .team-card {
+      display: flex;
+      flex-direction: column;
+    }
+    .team-photo {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      filter: grayscale(0.4) contrast(1.05);
+      margin-bottom: 1.25rem;
+      transition: filter 0.4s;
+    }
+    .team-card:hover .team-photo { filter: grayscale(0) contrast(1); }
+    .team-name {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 500;
+      color: var(--ink);
+      margin-bottom: 0.25rem;
+    }
+    .team-role {
+      font-size: 0.8125rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ash);
+    }
+
+    .media-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1px;
+      background: var(--fog);
+      border: 1px solid var(--fog);
+      margin-top: 4rem;
+    }
+    .media-card {
+      background: var(--white);
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 200px;
+    }
+    .media-source {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      font-weight: 400;
+      color: var(--ink);
+      margin-bottom: 0.5rem;
+    }
+    .media-headline {
+      font-size: 0.9375rem;
+      color: var(--graphite);
+      line-height: 1.4;
+      margin-bottom: 1.5rem;
+    }
+    .media-date {
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--silver);
+    }
+
+    .big-logo-section {
+      padding-block: 8rem;
+      text-align: center;
+      background: var(--ink);
+      position: relative;
+      overflow: hidden;
+    }
+    .big-logo-section img {
+      max-width: 480px;
+      width: 80%;
+      margin: 0 auto;
+      filter: drop-shadow(0 0 60px rgba(200,16,46,0.15));
+    }
+  </style>
+
+  <meta property="og:image" content="https://centrekey.com/images/og-share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:locale:alternate" content="fr_CA">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://centrekey.com/images/og-share.png">
+  <link rel="alternate" hreflang="en-ca" href="https://centrekey.com/about.html">
+  <link rel="alternate" hreflang="fr-ca" href="https://centrekey.com/fr/index.html">
+  <link rel="alternate" hreflang="x-default" href="https://centrekey.com/about.html">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["Organization", "RealEstateAgent", "ProfessionalService"],
+      "@id": "https://centrekey.com/#org",
+      "name": "CentreKey Property Management",
+      "alternateName": "CentreKey",
+      "url": "https://centrekey.com/",
+      "logo": "https://centrekey.com/images/centrekey-logo.jpeg",
+      "image": "https://centrekey.com/images/og-share.png",
+      "description": "Modern, technology-led condo property management for the GTA. Tenant placement, rent collection, maintenance, paralegal compliance, and full transparency reporting.",
+      "telephone": "+1-416-555-0000",
+      "email": "hello@centrekey.com",
+      "areaServed": [
+        { "@type": "City", "name": "Toronto" },
+        { "@type": "City", "name": "Etobicoke" },
+        { "@type": "City", "name": "North York" },
+        { "@type": "City", "name": "Scarborough" },
+        { "@type": "City", "name": "Mississauga" },
+        { "@type": "City", "name": "Oakville" },
+        { "@type": "City", "name": "Markham" },
+        { "@type": "City", "name": "Vaughan" },
+        { "@type": "City", "name": "Brampton" }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Toronto",
+        "addressRegion": "ON",
+        "addressCountry": "CA"
+      },
+      "knowsAbout": [
+        "Condo property management",
+        "Residential Tenancies Act compliance",
+        "Tenant screening",
+        "Rental income optimization",
+        "Landlord and Tenant Board"
+      ],
+      "sameAs": []
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://centrekey.com/#website",
+      "url": "https://centrekey.com/",
+      "name": "CentreKey",
+      "publisher": { "@id": "https://centrekey.com/#org" },
+      "inLanguage": ["en-CA", "fr-CA"]
+    }
+  ]
+}
+</script>
+
+  <script src="js/analytics.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand" aria-label="CentreKey home">
+        <img src="images/centrekey-logo.jpeg" alt="CentreKey" class="brand-logo">
+      </a>
+      <nav aria-label="Primary">
+        <ul class="primary-nav">
+          <li><a href="owners.html">For Owners</a></li>
+          <li><a href="realtors.html">For Realtors</a></li>
+          <li><a href="areas/index.html">Areas</a></li>
+          <li><a href="resources/index.html">Resources</a></li>
+          <li><a href="about.html" class="is-active">About</a></li>
+        </ul>
+      </nav>
+      <div class="header-cta">
+        <a href="contact.html" class="btn btn--outline">Contact</a>
+        <a href="owners.html#evaluation" class="btn btn--accent">Free Evaluation</a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <a href="#" class="lang-link is-active" aria-current="true" hreflang="en">EN</a>
+          <a href="fr/index.html" class="lang-link" hreflang="fr">FR</a>
+        </div>
+      </div>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" aria-hidden="true">
+    <ul>
+      <li><a href="owners.html">For Owners</a></li>
+      <li><a href="realtors.html">For Realtors</a></li>
+      <li><a href="areas/index.html">Areas</a></li>
+      <li><a href="resources/index.html">Resources</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="header-cta">
+      <a href="owners.html#evaluation" class="btn btn--accent btn--lg">Free Evaluation</a>
+    </div>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <a href="#" class="lang-link is-active" aria-current="true" hreflang="en">EN</a>
+        <a href="fr/index.html" class="lang-link" hreflang="fr">FR</a>
+      </div>
+
+  <main id="main" tabindex="-1">
+  </div>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero hero--medium">
+    <div class="hero-bg">
+      <img src="images/photos/161-toronto-downtown-skyline.jpg"
+           alt="Toronto skyline at twilight">
+    </div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <span class="eyebrow reveal">About CentreKey</span>
+      <h1 class="display-lg reveal reveal-delay-1">
+        Built by the people<br>
+        <em>who built this market.</em>
+      </h1>
+      <p class="hero-sub reveal reveal-delay-2">
+        CentreKey was founded by veterans of the GTA condo rental industry — operators who have leased, managed, and held thousands of units through every market cycle since the early 1990s. We started this company because we knew the standard could be higher.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ STORY ============ -->
+  <section>
+    <div class="container">
+      <div class="story-grid">
+        <div class="reveal">
+          <span class="eyebrow">Our story</span>
+          <h2 class="display-md" style="margin-top: 1rem;">Why we built<br>a different kind of property manager.</h2>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <p class="lead" style="margin-bottom: 1.5rem;">For thirty-five years, our founders watched the Toronto condo industry grow from a niche product into the city's defining housing form. We watched investor portfolios get built — and we watched far too many of them get quietly mismanaged.</p>
+          <p>The pattern was always the same. Owners signed up because the listing said "full-service," then spent the next five years emailing for missing statements, chasing maintenance approvals, and wondering why the rent on their unit somehow lagged the building average. Property management had become an industry where the customer was the last person served.</p>
+          <p>CentreKey is our answer. A modern, technology-led platform built on three uncompromising commitments: complete transparency for every owner, a single accountable point of contact for every property, and a service standard our founders would actually choose for their own portfolios.</p>
+          <p>We believe that an industry built around someone else's investment should be the most transparent industry there is. So we built it that way.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ VALUES ============ -->
+  <section class="bg-paper">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">What we believe</span>
+        <h2 class="display-md">Four principles that shape<br>every decision we make.</h2>
+      </div>
+
+      <div class="values-grid">
+        <div class="value-card reveal">
+          <span class="value-num">— 01 / Transparency</span>
+          <h3>Owners deserve to see everything.</h3>
+          <p>Every transaction, every photo, every approval, every conversation summary — published to your portal in real time. If we did it, you can see it.</p>
+        </div>
+        <div class="value-card reveal reveal-delay-1">
+          <span class="value-num">— 02 / Accountability</span>
+          <h3>One specialist. One inbox.</h3>
+          <p>Call centres and shared queues are how legacy companies hide. Every CentreKey owner gets a named specialist with a direct line and explicit ownership of outcomes.</p>
+        </div>
+        <div class="value-card reveal reveal-delay-2">
+          <span class="value-num">— 03 / Technology</span>
+          <h3>The tools should match the year.</h3>
+          <p>Modern owners expect modern interfaces. Real-time data, mobile-first portals, automated reconciliation — table stakes in 2026, table stakes for us.</p>
+        </div>
+        <div class="value-card reveal reveal-delay-3">
+          <span class="value-num">— 04 / Net Returns</span>
+          <h3>Gross rent is vanity. Net is the point.</h3>
+          <p>We optimize for what hits your account, not the headline rent number. Disciplined expense control matters as much as competitive pricing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BIG LOGO MOMENT ============ -->
+  <section class="big-logo-section">
+    <img src="images/centrekey-logo.jpeg" alt="CentreKey" class="reveal">
+    <p style="margin-top: 2.5rem; color: rgba(255,255,255,0.7); font-family: var(--font-display); font-size: 1.5rem; font-style: italic; max-width: 28ch; margin-left: auto; margin-right: auto;" class="reveal reveal-delay-1">
+      The centre of every condo we manage. The key your tenants hold.
+    </p>
+  </section>
+
+  <!-- ============ TEAM ============ -->
+  <section>
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">The team</span>
+        <h2 class="display-md">A small, senior team.<br>Decades of GTA condo expertise.</h2>
+        <p class="lead">CentreKey is led by a founding team with deep operational, legal, and technology experience in Toronto's condo market — and supported by a growing roster of specialists across leasing, accounting, maintenance, and compliance.</p>
+      </div>
+
+      <div class="team-grid">
+        <div class="team-card reveal">
+          <img class="team-photo" src="images/photos/171-professional-business-portrait.jpg" alt="ABC headshot placeholder">
+          <span class="team-name">ABC</span>
+          <span class="team-role">President &amp; Co-Founder</span>
+        </div>
+        <div class="team-card reveal reveal-delay-1">
+          <img class="team-photo" src="images/photos/181-professional-business-portrait.jpg" alt="EFB headshot placeholder">
+          <span class="team-name">EFB</span>
+          <span class="team-role">Chief Operating Officer</span>
+        </div>
+        <div class="team-card reveal reveal-delay-2">
+          <img class="team-photo" src="images/photos/191-professional-business-portrait.jpg" alt="GHI headshot placeholder">
+          <span class="team-name">GHI</span>
+          <span class="team-role">Head of Client Experience</span>
+        </div>
+        <div class="team-card reveal reveal-delay-3">
+          <img class="team-photo" src="images/photos/201-professional-business-portrait.jpg" alt="JKL headshot placeholder">
+          <span class="team-name">JKL</span>
+          <span class="team-role">Director of Compliance</span>
+        </div>
+      </div>
+
+      <p style="text-align: center; margin-top: 4rem; color: var(--ash); font-size: 0.9375rem;" class="reveal">
+        — Detailed bios coming soon. The CentreKey team continues to grow.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ IN THE MEDIA ============ -->
+  <section class="bg-paper">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">In the media</span>
+        <h2 class="display-md">Voices in the conversation about<br>where Toronto condo rentals go next.</h2>
+      </div>
+
+      <div class="media-grid reveal">
+        <article class="media-card">
+          <div>
+            <div class="media-source">The Globe and Mail</div>
+            <div class="media-headline">"Why GTA investor-owners are quietly switching property managers."</div>
+          </div>
+          <div class="media-date">Feature · Coming 2026</div>
+        </article>
+        <article class="media-card">
+          <div>
+            <div class="media-source">BNN Bloomberg</div>
+            <div class="media-headline">"What 2026's rent guideline really means for condo investors."</div>
+          </div>
+          <div class="media-date">Interview · Coming 2026</div>
+        </article>
+        <article class="media-card">
+          <div>
+            <div class="media-source">Storeys</div>
+            <div class="media-headline">"The next generation of property management — built around technology and trust."</div>
+          </div>
+          <div class="media-date">Profile · Coming 2026</div>
+        </article>
+        <article class="media-card">
+          <div>
+            <div class="media-source">Toronto Star</div>
+            <div class="media-headline">"Inside the GTA condo industry's transparency problem — and the operators trying to fix it."</div>
+          </div>
+          <div class="media-date">Op-Ed · Coming 2026</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CAREERS ============ -->
+  <section>
+    <div class="container">
+      <div class="section-head section-head--center reveal" style="text-align: center;">
+        <span class="eyebrow">Careers</span>
+        <h2 class="display-md">We're growing the team.<br>Quietly, deliberately.</h2>
+        <p class="lead" style="margin-left: auto; margin-right: auto;">CentreKey hires people who care about getting it right — not the people who happen to be available. If you've worked in condo leasing, accounting, paralegal, or technology and want to build something that owners actually thank you for, we'd like to talk.</p>
+      </div>
+      <div style="text-align: center;" class="reveal">
+        <a href="contact.html" class="btn btn--primary btn--lg">Get in touch <span class="btn-arrow" aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FINAL CTA ============ -->
+  <section class="cta-panel">
+    <div class="container">
+      <div class="cta-panel-inner">
+        <h2>Ready to see what<br>a modern property manager<br><em>feels</em> like?</h2>
+        <div class="cta-panel-actions">
+          <a href="owners.html#evaluation" class="btn btn--accent btn--lg">Get a Free Evaluation <span class="btn-arrow" aria-hidden="true">→</span></a>
+          <a href="contact.html" class="btn btn--outline btn--lg" style="border-color: rgba(255,255,255,0.4); color: #fff;">Talk to Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  </main>
+
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="images/centrekey-logo.jpeg" alt="CentreKey">
+          <p class="footer-tagline">Modern condo property management for the GTA — built around your returns.</p>
+          <address class="footer-contact" style="font-style: normal;">
+            Toronto, Ontario<br>
+            <a href="tel:+14165550000">(416) 555&#8209;0000</a><br>
+            <a href="mailto:hello@centrekey.com">hello@centrekey.com</a>
+          </address>
+        </div>
+        <div class="footer-col">
+          <h4>For Owners</h4>
+          <ul>
+            <li><a href="owners.html">Owner Hub</a></li>
+            <li><a href="owners.html#evaluation">Free Evaluation</a></li>
+            <li><a href="owners.html#paralegal">From the Paralegal Desk</a></li>
+            <li><a href="contact.html">Customer Service</a></li>
+            <li><a href="testimonials.html">Owner Testimonials</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="realtors.html">Realtors</a></li>
+            <li><a href="areas/index.html">Service Areas</a></li>
+            <li><a href="resources/index.html">Resources</a></li>
+            <li><a href="careers.html">Careers</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="resources/index.html">Legal &amp; Compliance</a></li>
+            <li><a href="resources/index.html">Financial &amp; Tax</a></li>
+            <li><a href="resources/index.html">Tenant Management</a></li>
+            <li><a href="resources/index.html">Investment Strategies</a></li>
+            <li><a href="resources/index.html">Risk &amp; Insurance</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 CentreKey Property Management Inc. All rights reserved.</span>
+        <ul class="footer-bottom-links">
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Use</a></li>
+          <li><a href="accessibility.html">Accessibility</a></li>
+          <li><a href="tenants.html">For Tenants</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

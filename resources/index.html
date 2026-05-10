@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resources — CentreKey Property Management Library</title>
+  <meta name="description" content="Plain-English guides on Ontario rental laws, condo investment strategy, taxes, tenant management, and risk for GTA condo owners and investors.">
+  <meta name="theme-color" content="#0A0A0A">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="icon" type="image/jpeg" href="../images/centrekey-logo.jpeg">
+
+  <style>
+    .resource-category {
+      padding: 4rem 0;
+      border-top: 1px solid var(--fog);
+    }
+    .resource-category:first-of-type { border-top: none; padding-top: 0; }
+
+    .resource-category-header {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 4rem;
+      margin-bottom: 3rem;
+      align-items: start;
+    }
+    .resource-category-num {
+      font-family: var(--font-display);
+      font-size: 0.875rem;
+      letter-spacing: 0.18em;
+      color: var(--accent);
+      text-transform: uppercase;
+      margin-bottom: 0.75rem;
+    }
+    .resource-category-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.75rem, 3vw, 2.5rem);
+      font-weight: 400;
+      color: var(--ink);
+      line-height: 1.1;
+    }
+    .resource-category-desc {
+      color: var(--graphite);
+      line-height: 1.7;
+    }
+
+    .article-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1px;
+      background: var(--fog);
+      border: 1px solid var(--fog);
+    }
+    .article-card {
+      background: var(--white);
+      padding: 2rem 1.75rem;
+      transition: background 0.25s;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: inherit;
+    }
+    .article-card:hover { background: var(--paper); }
+    .article-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 400;
+      color: var(--ink);
+      margin: 0;
+      line-height: 1.25;
+    }
+    .article-card p {
+      font-size: 0.9375rem;
+      color: var(--ash);
+      line-height: 1.55;
+      margin: 0;
+    }
+    .article-card-meta {
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--silver);
+      margin-top: auto;
+      padding-top: 1.25rem;
+    }
+    .article-card-link {
+      font-size: 0.875rem;
+      color: var(--ink);
+      border-bottom: 1px solid var(--ink);
+      align-self: flex-start;
+      padding-bottom: 1px;
+      margin-top: 0.5rem;
+      transition: color 0.2s, border-color 0.2s;
+    }
+    .article-card:hover .article-card-link {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+
+    @media (max-width: 880px) {
+      .resource-category-header { grid-template-columns: 1fr; gap: 1.5rem; }
+    }
+  </style>
+
+  <meta property="og:image" content="https://centrekey.com/images/og-share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:locale:alternate" content="fr_CA">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://centrekey.com/images/og-share.png">
+  <link rel="alternate" hreflang="en-ca" href="https://centrekey.com/resources/index.html">
+  <link rel="alternate" hreflang="fr-ca" href="https://centrekey.com/fr/index.html">
+  <link rel="alternate" hreflang="x-default" href="https://centrekey.com/resources/index.html">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["Organization", "RealEstateAgent", "ProfessionalService"],
+      "@id": "https://centrekey.com/#org",
+      "name": "CentreKey Property Management",
+      "alternateName": "CentreKey",
+      "url": "https://centrekey.com/",
+      "logo": "https://centrekey.com/images/centrekey-logo.jpeg",
+      "image": "https://centrekey.com/images/og-share.png",
+      "description": "Modern, technology-led condo property management for the GTA. Tenant placement, rent collection, maintenance, paralegal compliance, and full transparency reporting.",
+      "telephone": "+1-416-555-0000",
+      "email": "hello@centrekey.com",
+      "areaServed": [
+        { "@type": "City", "name": "Toronto" },
+        { "@type": "City", "name": "Etobicoke" },
+        { "@type": "City", "name": "North York" },
+        { "@type": "City", "name": "Scarborough" },
+        { "@type": "City", "name": "Mississauga" },
+        { "@type": "City", "name": "Oakville" },
+        { "@type": "City", "name": "Markham" },
+        { "@type": "City", "name": "Vaughan" },
+        { "@type": "City", "name": "Brampton" }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Toronto",
+        "addressRegion": "ON",
+        "addressCountry": "CA"
+      },
+      "knowsAbout": [
+        "Condo property management",
+        "Residential Tenancies Act compliance",
+        "Tenant screening",
+        "Rental income optimization",
+        "Landlord and Tenant Board"
+      ],
+      "sameAs": []
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://centrekey.com/#website",
+      "url": "https://centrekey.com/",
+      "name": "CentreKey",
+      "publisher": { "@id": "https://centrekey.com/#org" },
+      "inLanguage": ["en-CA", "fr-CA"]
+    }
+  ]
+}
+</script>
+
+  <script src="../js/analytics.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../index.html" class="brand" aria-label="CentreKey home">
+        <img src="../images/centrekey-logo.jpeg" alt="CentreKey" class="brand-logo">
+      </a>
+      <nav aria-label="Primary">
+        <ul class="primary-nav">
+          <li><a href="../owners.html">For Owners</a></li>
+          <li><a href="../realtors.html">For Realtors</a></li>
+          <li><a href="../areas/index.html">Areas</a></li>
+          <li><a href="index.html" class="is-active">Resources</a></li>
+          <li><a href="../about.html">About</a></li>
+        </ul>
+      </nav>
+      <div class="header-cta">
+        <a href="../contact.html" class="btn btn--outline">Contact</a>
+        <a href="../owners.html#evaluation" class="btn btn--accent">Free Evaluation</a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <a href="#" class="lang-link is-active" aria-current="true" hreflang="en">EN</a>
+          <a href="../fr/index.html" class="lang-link" hreflang="fr">FR</a>
+        </div>
+      </div>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" aria-hidden="true">
+    <ul>
+      <li><a href="../owners.html">For Owners</a></li>
+      <li><a href="../realtors.html">For Realtors</a></li>
+      <li><a href="../areas/index.html">Areas</a></li>
+      <li><a href="index.html">Resources</a></li>
+      <li><a href="../about.html">About</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+    <div class="header-cta">
+      <a href="../owners.html#evaluation" class="btn btn--accent btn--lg">Free Evaluation</a>
+    </div>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <a href="#" class="lang-link is-active" aria-current="true" hreflang="en">EN</a>
+        <a href="../fr/index.html" class="lang-link" hreflang="fr">FR</a>
+      </div>
+
+  <main id="main" tabindex="-1">
+  </div>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero hero--medium hero--light">
+    <div class="hero-bg">
+      <img src="../images/photos/351-open-notebook-warm.jpg"
+           alt="Editorial reading materials">
+    </div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <span class="eyebrow reveal">The CentreKey resource library</span>
+      <h1 class="display-lg reveal reveal-delay-1">
+        Plain-English guidance<br>
+        <em>for Ontario condo owners.</em>
+      </h1>
+      <p class="hero-sub reveal reveal-delay-2">
+        Five categories, dozens of guides — written by the people who navigate Ontario's rental rules every single day. No legalese. No fluff. Just the practical guidance most owners can't find anywhere else.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ CATEGORIES ============ -->
+  <section>
+    <div class="container">
+
+      <!-- 01 LEGAL & COMPLIANCE -->
+      <article class="resource-category reveal">
+        <div class="resource-category-header">
+          <div>
+            <div class="resource-category-num">— 01 / Category</div>
+            <h2 class="resource-category-title">Legal &amp; Compliance</h2>
+          </div>
+          <p class="resource-category-desc">Ontario's <em>Residential Tenancies Act</em>, LTB processes, notice requirements, and the procedural rules that disproportionately determine landlord outcomes. The category most owners say they wish they'd read sooner.</p>
+        </div>
+
+        <div class="article-list">
+          <a href="ontario-rta-guide.html" class="article-card">
+            <h3>Ontario RTA: A Condo Owner's Complete Guide</h3>
+            <p>Your rights, your obligations, and the most common procedural mistakes that land owners at the LTB.</p>
+            <span class="article-card-meta">Guide · 12 min read</span>
+            <span class="article-card-link">Read the guide →</span>
+          </a>
+          <a href="rent-increase-guidelines-2026.html" class="article-card">
+            <h3>2025–2026 Ontario Rent Increase Guidelines</h3>
+            <p>The 2.5% rule, the buildings exempt from it, and how the N1 form actually works in practice.</p>
+            <span class="article-card-meta">Guide · 8 min read</span>
+            <span class="article-card-link">Read the guide →</span>
+          </a>
+          <a href="how-to-evict-tenant-ontario.html" class="article-card">
+            <h3>How to Evict a Tenant in Ontario</h3>
+            <p>The N4, N12, and L1 process for condo landlords — including the documentation that determines LTB outcomes.</p>
+            <span class="article-card-meta">Guide · 14 min read</span>
+            <span class="article-card-link">Read the guide →</span>
+          </a>
+          <a href="ltb-notice-forms-guide.html" class="article-card">
+            <h3>Ontario LTB Notice Forms Guide</h3>
+            <p>Entry, termination, rent change. The forms you actually need, and the most common procedural mistakes.</p>
+            <span class="article-card-meta">Guide · 10 min read</span>
+            <span class="article-card-link">Read the guide →</span>
+          </a>
+          <a href="non-payment-of-rent.html" class="article-card">
+            <h3>Tenant Not Paying Rent: Step-by-Step</h3>
+            <p>What to do today, what to wait on, and the photo-and-paper trail that determines whether you win at the LTB.</p>
+            <span class="article-card-meta">Guide · 9 min read</span>
+            <span class="article-card-link">Read the guide →</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- 02 FINANCIAL & TAX -->
+      <article class="resource-category reveal">
+        <div class="resource-category-header">
+          <div>
+            <div class="resource-category-num">— 02 / Category</div>
+            <h2 class="resource-category-title">Financial &amp; Tax</h2>
+          </div>
+          <p class="resource-category-desc">Rental income tax, condo fees, reserve funds, AGI applications, and the cash-flow math most condo owners don't run until tax season — when it's too late to optimize.</p>
+        </div>
+
+        <div class="article-list">
+          <a href="rental-income-tax-guide.html" class="article-card">
+            <h3>Rental Income Tax &amp; Deductions: 2026 CRA Guide</h3>
+            <p>Every deductible expense Ontario condo owners commonly miss — with a one-page worksheet you can take to your accountant.</p>
+            <span class="article-card-meta">Guide · 11 min read</span>
+            <span class="article-card-link">Read the guide →</span>
+          </a>
+          <a href="condo-fees-reserve-funds.html" class="article-card">
+            <h3>Condo Fees, Reserve Funds &amp; Cash Flow</h3>
+            <p>How rising condo fees and reserve fund special assessments affect your real profit — and what to watch for.</p>
+            <span class="article-card-meta">Guide · 7 min read</span>
+            <span class="article-card-link">Read the guide →</span>
+          </a>
+          <a href="above-guideline-increases.html" class="article-card">
+            <h3>Above-Guideline Increases (AGI) in Ontario</h3>
+            <p>When you can apply for more than 2.5%, what gets approved, and the documentation that makes the difference.</p>
+            <span class="article-card-meta">Guide · 9 min read</span>
+            <span class="article-card-link">Read the guide →</span>
+          </a>
+          <a href="vacant-home-tax-toronto.html" class="article-card">
+            <h3>Toronto Vacant Home Tax: What Condo Owners Need to Know</h3>
+            <p>The 1% (now higher) tax that catches owners off guard, the declaration deadlines, and how to stay on the right side.</p>
+            <span class="article-card-meta">Guide · 6 min read</span>
+            <span class="article-card-link">Read the guide →</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- 03 TENANT MANAGEMENT & LEASING -->
+      <article class="resource-category reveal">
+        <div class="resource-category-header">
+          <div>
+            <div class="resource-category-num">— 03 / Category</div>
+            <h2 class="resource-category-title">Tenant Management &amp; Leasing</h2>
+          </div>
+          <p class="resource-category-desc">The right tenant determines almost everything that happens next. Screening, lease structuring, renewals, and the maintenance responsibility lines that owners and tenants get wrong most often.</p>
+        </div>
+
+        <div class="article-list">
+          <a href="tenant-screening-best-practices.html" class="article-card">
+            <h3>Tenant Screening in Ontario: Best Practices</h3>
+            <p>Multi-bureau credit, employment verification, prior-landlord references — and the Human Rights Code rules you have to navigate.</p>
+            <span class="article-card-meta">Guide · 9 min read</span>
+            <span class="article-card-link">Read the guide →</span>
+          </a>
+          <a href="standard-lease-ontario.html" class="article-card">
+            <h3>Ontario Standard Lease: Fixed-Term vs Month-to-Month</h3>
+            <p>The Ontario Standard Lease, what's negotiable and what isn't, renewal mechanics, and end-of-lease defaults.</p>
+            <span class="article-card-meta">Guide · 8 min read</span>
+            <span class="article-card-link">Read the guide →</span>
+          </a>
+          <a href="maintenance-responsibilities.html" class="article-card">
+            <h3>Maintenance &amp; Repairs: Owner vs Tenant Responsibilities</h3>
+            <p>The lines that get confused most often — and the photo documentation that protects both sides at the LTB.</p>
+            <span class="article-card-meta">Guide · 7 min read</span>
+            <span class="article-card-link">Read the guide →</span>
+          </a>
+          <a href="interim-occupancy.html" class="article-card">
+            <h3>Leasing During Interim Occupancy</h3>
+            <p>The pre-registration period that confuses most new condo owners — what's allowed, what isn't, and how to plan around it.</p>
+            <span class="article-card-meta">Guide · 8 min read</span>
+            <span class="article-card-link">Read the guide →</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- 04 INVESTMENT STRATEGIES -->
+      <article class="resource-category reveal">
+        <div class="resource-category-header">
+          <div>
+            <div class="resource-category-num">— 04 / Category</div>
+            <h2 class="resource-category-title">Condo-Specific &amp; Investment Strategies</h2>
+          </div>
+          <p class="resource-category-desc">Where condo investing actually differs from generic real estate. Bylaws, board obligations, short-term rental rules, and the yield-optimization moves that compound across a portfolio.</p>
+        </div>
+
+        <div class="article-list">
+          <a href="condo-bylaws-landlord-rules.html" class="article-card">
+            <h3>Condo Bylaws &amp; Landlord Rules in Ontario</h3>
+            <p>Dealing with boards, short-term rental restrictions, owner rights, and how to prevent issues before they escalate.</p>
+            <span class="article-card-meta">Guide · 10 min read</span>
+            <span class="article-card-link">Read the guide →</span>
+          </a>
+          <a href="short-term-rentals-condos.html" class="article-card">
+            <h3>Short-Term Rentals (Airbnb) in GTA Condos</h3>
+            <p>Bylaws, municipal rules, the practical investor risks, and the rare situations where short-term still makes sense.</p>
+            <span class="article-card-meta">Guide · 9 min read</span>
+            <span class="article-card-link">Read the guide →</span>
+          </a>
+          <a href="maximizing-rental-yield-2026.html" class="article-card">
+            <h3>Maximizing Rental Yield in the 2026 GTA Market</h3>
+            <p>Pricing, incentive economics, and what's actually working in downtown Toronto post-rent-cap.</p>
+            <span class="article-card-meta">Guide · 11 min read</span>
+            <span class="article-card-link">Read the guide →</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- 05 RISK MANAGEMENT -->
+      <article class="resource-category reveal">
+        <div class="resource-category-header">
+          <div>
+            <div class="resource-category-num">— 05 / Category</div>
+            <h2 class="resource-category-title">Risk Management &amp; Professional Support</h2>
+          </div>
+          <p class="resource-category-desc">Insurance gaps, tenant insurance verification, when professional management is worth the fee — and the operational decisions that determine whether you sleep through the next 2&nbsp;a.m. flood call.</p>
+        </div>
+
+        <div class="article-list">
+          <a href="landlord-insurance.html" class="article-card">
+            <h3>Landlord Insurance for Ontario Condo Rentals</h3>
+            <p>What your condo corporation's master policy covers, what it doesn't, and the gaps that catch unit owners off guard.</p>
+            <span class="article-card-meta">Guide · 9 min read</span>
+            <span class="article-card-link">Read the guide →</span>
+          </a>
+          <a href="professional-management.html" class="article-card">
+            <h3>Why GTA Condo Owners Choose Professional Management</h3>
+            <p>The math on time saved vs fees paid, and the situations where self-managing a condo unit is genuinely the wrong call.</p>
+            <span class="article-card-meta">Guide · 7 min read</span>
+            <span class="article-card-link">Read the guide →</span>
+          </a>
+          <a href="why-deductibles-matter.html" class="article-card">
+            <h3>Why Deductibles Matter: A Hidden Cost</h3>
+            <p>The deductible math that turns a small claim into a real expense — and how owners unknowingly pay double.</p>
+            <span class="article-card-meta">Guide · 5 min read</span>
+            <span class="article-card-link">Read the guide →</span>
+          </a>
+          <a href="tenant-insurance-checklist.html" class="article-card">
+            <h3>The Tenant Insurance Verification Checklist</h3>
+            <p>What CentreKey verifies before move-in, what owners should review at renewal, and the red flags worth catching early.</p>
+            <span class="article-card-meta">Checklist · 6 min read</span>
+            <span class="article-card-link">Read the checklist →</span>
+          </a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="cta-panel">
+    <div class="container">
+      <div class="cta-panel-inner">
+        <h2>Or skip the reading.<br><em>Let CentreKey handle the rules for you.</em></h2>
+        <div class="cta-panel-actions">
+          <a href="../owners.html#evaluation" class="btn btn--accent btn--lg">Get a Free Evaluation <span class="btn-arrow" aria-hidden="true">→</span></a>
+          <a href="../owners.html" class="btn btn--outline btn--lg" style="border-color: rgba(255,255,255,0.4); color: #fff;">How CentreKey Works</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  </main>
+
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="../images/centrekey-logo.jpeg" alt="CentreKey">
+          <p class="footer-tagline">Modern condo property management for the GTA — built around your returns.</p>
+          <address class="footer-contact" style="font-style: normal;">
+            Toronto, Ontario<br>
+            <a href="tel:+14165550000">(416) 555&#8209;0000</a><br>
+            <a href="mailto:hello@centrekey.com">hello@centrekey.com</a>
+          </address>
+        </div>
+        <div class="footer-col">
+          <h4>For Owners</h4>
+          <ul>
+            <li><a href="../owners.html">Owner Hub</a></li>
+            <li><a href="../owners.html#evaluation">Free Evaluation</a></li>
+            <li><a href="../owners.html#paralegal">From the Paralegal Desk</a></li>
+            <li><a href="../contact.html">Customer Service</a></li>
+            <li><a href="../testimonials.html">Owner Testimonials</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="../about.html">About</a></li>
+            <li><a href="../realtors.html">Realtors</a></li>
+            <li><a href="../areas/index.html">Service Areas</a></li>
+            <li><a href="index.html">Resources</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="index.html">Legal &amp; Compliance</a></li>
+            <li><a href="index.html">Financial &amp; Tax</a></li>
+            <li><a href="index.html">Tenant Management</a></li>
+            <li><a href="index.html">Investment Strategies</a></li>
+            <li><a href="index.html">Risk &amp; Insurance</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 CentreKey Property Management Inc. All rights reserved.</span>
+        <ul class="footer-bottom-links">
+          <li><a href="../privacy.html">Privacy Policy</a></li>
+          <li><a href="../terms.html">Terms of Use</a></li>
+          <li><a href="../accessibility.html">Accessibility</a></li>
+          <li><a href="../tenants.html">For Tenants</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

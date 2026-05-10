@@ -1,0 +1,14 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Dev tooling
+node_modules/
+.wrangler/
+.dev.vars
+
+# Python helper bytecode
+scripts/__pycache__/
+*.pyc
